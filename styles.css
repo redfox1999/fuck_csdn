@@ -1,0 +1,26 @@
+/* 重置所有元素的user-select样式，确保文本可以被选择 */
+* {
+  user-select: text !important;
+  -webkit-user-select: text !important;
+  -moz-user-select: text !important;
+  -ms-user-select: text !important;
+}
+
+/* 特别针对代码块和pre元素 */
+pre,
+code,
+textarea,
+input {
+  user-select: text !important;
+  -webkit-user-select: text !important;
+  -moz-user-select: text !important;
+  -ms-user-select: text !important;
+}
+
+/* 确保页面中的所有文本都可以被选择 */
+body {
+  user-select: text !important;
+  -webkit-user-select: text !important;
+  -moz-user-select: text !important;
+  -ms-user-select: text !important;
+}
